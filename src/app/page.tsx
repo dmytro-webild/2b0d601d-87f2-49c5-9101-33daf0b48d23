@@ -65,7 +65,7 @@ export default function LandingPage() {
           href: "https://wa.me/966500000000",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/luxury-architecture-exterior-design_23-2151920917.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/luxury-architecture-exterior-design_23-2151920917.jpg?_wi=1"
       imageAlt="luxury villa exterior modern architecture riyadh"
       mediaAnimation="opacity"
       avatars={[
@@ -233,7 +233,7 @@ export default function LandingPage() {
           button: {
             text: "View Documents",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/luxury-architecture-exterior-design_23-2151920917.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/luxury-architecture-exterior-design_23-2151920917.jpg?_wi=2",
           imageAlt: "contemporary living room",
         },
       ]}
@@ -295,7 +295,7 @@ export default function LandingPage() {
         required: true,
       }}
       buttonText="Contact Sales Representative"
-      imageSrc="http://img.b2bpic.net/free-photo/luxury-architecture-exterior-design_23-2151920917.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/luxury-architecture-exterior-design_23-2151920917.jpg?_wi=3"
     />
   </div>
 
